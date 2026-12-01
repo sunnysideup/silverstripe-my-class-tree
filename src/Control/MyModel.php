@@ -16,7 +16,7 @@ class MyModel extends Controller
 
     public function raw()
     {
-        $html = $this->array2ul($this->hierarchyOfClasses(DataObject::class));
+        $html = static::array2ul($this->hierarchyOfClasses(DataObject::class));
         echo DBField::create_field('HTMLText', $html)->raw();
         return [];
     }
@@ -95,7 +95,7 @@ class MyModel extends Controller
                 ];
             }
         }
-        return empty($return) ? [] : $return;
+        return $return;
     }
 
     /**
