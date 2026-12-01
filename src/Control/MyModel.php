@@ -1,6 +1,6 @@
 <?php
 
-namespace Sunnysideup\MyClassTre\Controller;
+namespace Sunnysideup\MyClassTree\Control;
 
 use SilverStripe\Control\Controller;
 use SilverStripe\Core\ClassInfo;
